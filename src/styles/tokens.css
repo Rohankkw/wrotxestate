@@ -1,0 +1,157 @@
+:root {
+  /* Replacement World: 1920s Jaipur Royal Architectural Gazette & Indigo Monograph */
+  --surface-chalk: #f2efe9;
+  --surface-chalk-raised: #faf8f4;
+  --surface-alabaster: #e5e0d5;
+
+  --surface-indigo-deep: #0b1426;
+  --surface-indigo: #11203b;
+  --surface-indigo-raised: #1a2d50;
+
+  /* Metals & Sindoor Accent (zero black-and-gold cliché) */
+  --metal-sand: #b9a98a;
+  --metal-sand-soft: #d5c9b1;
+  --accent-sindoor: #8f2436;
+  --accent-sindoor-hover: #a62b40;
+
+  /* Text roles on bright chalk/alabaster */
+  --ink-primary: #11203b;
+  --ink-secondary: #344157;
+  --ink-muted: #536074;
+
+  /* Text roles on deep Jaipur indigo */
+  --ink-indigo-primary: #f2efe9;
+  --ink-indigo-secondary: #cbd2df;
+  --ink-indigo-muted: #9aa7bf;
+
+  /* Hairlines */
+  --rule-light: rgba(17, 32, 59, 0.14);
+  --rule-light-strong: rgba(17, 32, 59, 0.30);
+  --rule-indigo: rgba(213, 201, 177, 0.20);
+  --rule-indigo-strong: rgba(213, 201, 177, 0.42);
+
+  /* Completely Replaced Typography: Rozha One + Source Sans 3 + Azeret Mono */
+  --font-display: 'Rozha One', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Azeret Mono', ui-monospace, monospace;
+
+  /* 4px Spacing Rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Radii */
+  --radius-control: 4px;
+  --radius-plate: 3px;
+
+  /* Motion Curves (Emil Kowalski) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --dur-press: 140ms;
+  --dur-ui: 200ms;
+  --dur-drawer: 420ms;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--surface-indigo-deep);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-color: var(--metal-sand) var(--surface-chalk);
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--surface-chalk);
+  color: var(--ink-primary);
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--surface-indigo);
+  color: var(--surface-chalk-raised);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-sindoor);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-alabaster);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(17, 32, 59, 0.32);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
